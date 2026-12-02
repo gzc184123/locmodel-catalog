@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "note": "官方 LocModel 3.1.0 的画图 / 视频内置清单 + 每日自动收录的 HuggingFace 仓库；自动条目的组件需按仓库文件核对。",
   "image": [
     {
@@ -3110,6 +3110,36 @@
           "quant": "Q2_K",
           "file": "minimax_h3_image_pruned-Q2_K.gguf",
           "sizeGb": 7.2
+        }
+      ]
+    },
+    {
+      "id": "z-image",
+      "name": "Z Image",
+      "kind": "image",
+      "repo": "leejet/Z-Image-GGUF",
+      "quant": "Q4_0",
+      "sizeGb": 3.6,
+      "note": "图片生成模型；推荐 Q4_0（3.6 GB）。",
+      "quants": [
+        "Q4_0",
+        "Q8_0"
+      ],
+      "source": "auto",
+      "downloads": 3524,
+      "lastModified": "",
+      "descSource": "meta",
+      "descUpdated": "2026-12-02",
+      "variants": [
+        {
+          "quant": "Q8_0",
+          "file": "z_image-Q8_0.gguf",
+          "sizeGb": 6.1
+        },
+        {
+          "quant": "Q4_0",
+          "file": "z_image-Q4_0.gguf",
+          "sizeGb": 3.6
         }
       ]
     }
